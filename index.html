@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>48º BPM/M - Polícia Militar</title>
+    <meta name="description" content="Homepage Oficial do 48º Batalhão de Polícia Militar Metropolitano">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Outlined" rel="stylesheet">
+</head>
+<body>
+    <!-- Efeitos Visuais Background -->
+    <div class="scanlines"></div>
+    <div class="grid-bg"></div>
+
+    <!-- Cabeçalho Principal -->
+    <header class="header">
+        <div class="header-logo">
+            <img src="brasao.jpg" alt="Brasão 48º BPM/M" class="logo-img">
+            <div class="header-title">
+                <h1>48º BPM/M</h1>
+                <p>POLÍCIA MILITAR DO ESTADO DE SÃO PAULO</p>
+            </div>
+        </div>
+        
+        <nav class="nav-links">
+            <a href="#">Início</a>
+            <a href="#">Comandante</a>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Seção Hero -->
+        <section class="hero">
+            <div class="carousel">
+                <div class="carousel-slide active">
+                    <img src="WhatsApp Image 2026-07-04 at 07.57.31 (1).jpeg" alt="Slide 1">
+                </div>
+                <div class="carousel-slide">
+                    <img src="WhatsApp Image 2026-07-04 at 07.57.31.jpeg" alt="Slide 2" class="custom-position-2">
+                </div>
+                <div class="carousel-slide">
+                    <img src="WhatsApp Image 2026-07-04 at 07.57.32 (1).jpeg" alt="Slide 3" class="custom-position-up">
+                </div>
+                <div class="carousel-slide">
+                    <img src="WhatsApp Image 2026-07-04 at 07.57.32.jpeg" alt="Slide 4" class="custom-position">
+                </div>
+                <div class="carousel-overlay"></div>
+            </div>
+
+            <div class="hero-content">
+                <div class="badge">
+                    <span class="dot"></span> SISTEMA ATIVO
+                </div>
+                <h2>Rumo aos 200 anos</h2>
+                <p>"Nós, policiais militares, sob a proteção de Deus, estamos compromissados com a defesa da vida, da integridade física e da dignidade da pessoa humana."</p>
+                <a href="#acesso-rapido" class="btn-primary">
+                    Servindo e Protegendo
+                    <i class="material-icons-outlined">arrow_downward</i>
+                </a>
+            </div>
+        </section>
+
+        <!-- Acesso Rápido -->
+        <section id="acesso-rapido" class="quick-access">
+            <a href="http://www.intranet.policiamilitar.sp.gov.br/" target="_blank" rel="noopener noreferrer" class="qa-card">
+                <i class="material-icons-outlined">public</i>
+                <h3>Intranet</h3>
+                <p class="qa-desc">Acesso à Intranet PM</p>
+            </a>
+            <div class="qa-card qa-card-form">
+                <i class="material-icons-outlined">assignment</i>
+                <h3>Dejem / Delegada</h3>
+                <form id="dejem-form" class="dejem-form">
+                    <input type="text" id="policial-id" placeholder="Digite o ID" required>
+                    <button type="submit" class="btn-secondary">Consultar PDF</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Rodapé -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-map">
+                <iframe 
+                    src="https://www.google.com/maps?q=R.+Vicente+Avelar,+100+-+Conj.+Res.+Jos%C3%A9+Bonif%C3%A1cio,+S%C3%A3o+Paulo+-+SP,+08253-190&output=embed" 
+                    width="100%" 
+                    height="100%" 
+                    style="border:0; border-radius: 0.5rem;" 
+                    allowfullscreen="" 
+                    loading="lazy" 
+                    referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+            
+            <div class="footer-contact">
+                <h4>48º BPM/M</h4>
+                <div class="contact-info">
+                    <p><i class="material-icons-outlined">location_on</i> R. Vicente Avelar, 100 - Conj. Res. José Bonifácio, São Paulo - SP, 08253-190</p>
+                    <p><i class="material-icons-outlined">phone</i> (11) 2521-6312</p>
+                    <p><i class="material-icons-outlined">email</i> 48bpmmp5@policiamilitar.sp.gov.br</p>
+                </div>
+                
+                <a href="#" class="social-link" target="_blank">
+                    <span>Siga o 48º BPM/M no Instagram</span>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                        <path d="M8 0C5.829 0 5.556.01 4.703.048 3.85.088 3.269.222 2.76.42a3.9 3.9 0 0 0-1.417.923A3.9 3.9 0 0 0 .42 2.76C.222 3.268.087 3.85.048 4.7.01 5.555 0 5.827 0 8.001c0 2.172.01 2.444.048 3.297.04.852.174 1.433.372 1.942.205.526.478.972.923 1.417.444.445.89.719 1.416.923.51.198 1.09.333 1.942.372C5.555 15.99 5.827 16 8 16s2.444-.01 3.298-.048c.851-.04 1.434-.174 1.943-.372a3.9 3.9 0 0 0 1.416-.923c.445-.445.718-.891.923-1.417.197-.509.332-1.09.372-1.942C15.99 10.445 16 10.173 16 8s-.01-2.445-.048-3.299c-.04-.851-.175-1.433-.372-1.941a3.9 3.9 0 0 0-.923-1.417A3.9 3.9 0 0 0 13.24.42c-.51-.198-1.092-.333-1.943-.372C10.443.01 10.172 0 7.998 0zm-.717 1.442h.718c2.136 0 2.389.007 3.232.046.78.036 1.204.166 1.486.275.373.145.64.319.92.599s.453.546.598.92c.11.281.24.705.275 1.485.039.843.047 1.096.047 3.231s-.008 2.389-.047 3.232c-.035.78-.166 1.203-.275 1.485a2.5 2.5 0 0 1-.599.919c-.28.28-.546.453-.92.598-.28.11-.704.24-1.485.276-.843.038-1.096.047-3.232.047s-2.39-.009-3.233-.047c-.78-.036-1.203-.166-1.485-.276a2.5 2.5 0 0 1-.92-.598 2.5 2.5 0 0 1-.6-.92c-.109-.281-.24-.705-.275-1.485-.038-.843-.046-1.096-.046-3.233s.008-2.388.046-3.231c.036-.78.166-1.204.276-1.486.145-.373.319-.64.599-.92s.546-.453.92-.598c.282-.11.705-.24 1.485-.276.738-.034 1.024-.044 2.515-.045zm4.988 1.328a.96.96 0 1 0 0 1.92.96.96 0 0 0 0-1.92m-4.27 1.122a4.109 4.109 0 1 0 0 8.217 4.109 4.109 0 0 0 0-8.217m0 1.441a2.667 2.667 0 1 1 0 5.334 2.667 2.667 0 0 1 0-5.334"/>
+                    </svg>
+                </a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 48º BPM/M - Polícia Militar do Estado de São Paulo</p>
+            <p style="margin-top: 0.5rem; color: #fff; font-weight: 400; font-size: 0.7rem; opacity: 0.8;">Desenvolvido por CB PM Victor</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
