@@ -452,9 +452,105 @@ body {
     font-size: 0.8rem;
 }
 
+/* Comandante Page */
+.comandante-page {
+    padding: 8rem 5% 4rem;
+    min-height: 80vh;
+}
+
+.comandante-container {
+    max-width: 800px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2.5rem;
+    background: var(--glass-bg);
+    border: 1px solid var(--glass-border);
+    border-radius: 1rem;
+    padding: 3rem;
+    backdrop-filter: blur(10px);
+}
+
+.comandante-img {
+    width: 100%;
+    max-width: 350px;
+    border-radius: 1rem;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+    border: 1px solid var(--glass-border);
+    object-fit: cover;
+}
+
+.comandante-info h2 {
+    font-size: 2rem;
+    font-weight: 800;
+    margin-bottom: 0.5rem;
+    color: var(--primary-red);
+}
+
+.comandante-nascimento {
+    font-size: 1.1rem;
+    color: var(--grey-text);
+    margin-bottom: 2rem;
+}
+
+.comandante-details {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.detail-block h3 {
+    font-size: 1.2rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+    color: #fff;
+    border-bottom: 1px solid var(--glass-border);
+    padding-bottom: 0.5rem;
+}
+
+.detail-block h3 i {
+    color: var(--primary-red);
+}
+
+.detail-block ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+.detail-block ul li {
+    margin-bottom: 0.8rem;
+    font-size: 1rem;
+    color: #e0e0e0;
+    position: relative;
+    padding-left: 1.5rem;
+}
+
+.detail-block ul li::before {
+    content: '•';
+    position: absolute;
+    left: 0;
+    color: var(--primary-red);
+    font-size: 1.5rem;
+    line-height: 1rem;
+}
+
+.nav-links a.active {
+    color: #fff;
+    border-bottom: 2px solid var(--primary-red);
+    padding-bottom: 0.2rem;
+}
+
 /* Responsividade */
 @media (max-width: 768px) {
     .nav-links { display: none; }
     .footer-container { grid-template-columns: 1fr; }
     .hero { padding-top: 8rem; }
+    .comandante-container {
+        grid-template-columns: 1fr;
+        padding: 1.5rem;
+    }
 }
+
